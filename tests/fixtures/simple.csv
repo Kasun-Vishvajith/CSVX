@@ -1,0 +1,11 @@
+id,name,age,salary,department,has_bonus
+1,Alice,30,70000,Engineering,True
+2,Bob,25,50000,Marketing,False
+2,Bob,25,50000,Marketing,False
+3,Charlie,,60000,Sales,True
+4,David,45,90000,HR,False
+5,Eve,35,,Engineering,True
+6,Frank,28,55000,Marketing,False
+7,Grace,40,80000,Sales,True
+8,Hank,32,65000,HR,False
+9,Ivy,27,48000,Engineering,True

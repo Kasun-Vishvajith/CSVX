@@ -1,0 +1,2 @@
+[console_scripts]
+csvx = csvx.cli.main:app

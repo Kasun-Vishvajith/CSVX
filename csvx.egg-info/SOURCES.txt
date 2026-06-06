@@ -1,0 +1,14 @@
+LICENSE
+README.md
+pyproject.toml
+csvx/__init__.py
+csvx.egg-info/PKG-INFO
+csvx.egg-info/SOURCES.txt
+csvx.egg-info/dependency_links.txt
+csvx.egg-info/entry_points.txt
+csvx.egg-info/requires.txt
+csvx.egg-info/top_level.txt
+csvx/cli/main.py
+csvx/engine/__init__.py
+csvx/formatters/tables.py
+tests/test_cli.py
